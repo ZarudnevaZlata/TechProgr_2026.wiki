@@ -46,7 +46,7 @@
 - [Диаграмма классов для сервера]
 - [Диаграмма классов для клиента]
 ### Use-case диаграмма
-<img width="1536" height="1024" alt="USECASE" src="https://github.com/user-attachments/assets/cf474479-ffe1-40f0-9568-6a54809cbd1a" />
+<img width="1000" height="900" alt="USECASE" src="https://github.com/user-attachments/assets/cf474479-ffe1-40f0-9568-6a54809cbd1a" />
 
 
 - [Стратегия тестирования]
