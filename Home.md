@@ -49,9 +49,9 @@
 ## Диаграмма классов для клиента
 <img width="1625" height="968" alt="Диаграммы классов для клиента" src="https://github.com/user-attachments/assets/a31e7a2e-c465-4a03-8ce6-25c68d725e94" />
 
-
 ## Use-case диаграмма
-<img width="1000" height="800" alt="USECASE" src="https://github.com/user-attachments/assets/cf474479-ffe1-40f0-9568-6a54809cbd1a" />
+<img width="1536" height="1024" alt="USECASE" src="https://github.com/user-attachments/assets/7ade5657-04f7-4eb0-b588-9b68ebca0ec2" />
+
 
 # Механизм ролей (клиент + сервер)
 
