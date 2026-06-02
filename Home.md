@@ -50,7 +50,8 @@
 <img width="1625" height="968" alt="Диаграммы классов для клиента" src="https://github.com/user-attachments/assets/a31e7a2e-c465-4a03-8ce6-25c68d725e94" />
 
 ## Use-case диаграмма
-<img width="1536" height="1024" alt="USECASE" src="https://github.com/user-attachments/assets/7ade5657-04f7-4eb0-b588-9b68ebca0ec2" />
+<img width="518" height="703" alt="Диаграмма без названия drawio (1)" src="https://github.com/user-attachments/assets/a2bf6927-1ddd-46af-b5c6-783fdb574950" />
+
 
 
 # Механизм ролей (клиент + сервер)
